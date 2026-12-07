@@ -89,14 +89,14 @@
     <td>
       <img
         height="200"
-        src="https://souza-j10-github-stats.vercel.app/api?username=SouzaJ10&show_icons=true&theme=tokyonight&include_all_commits=true"
+        src="https://github-stats-extended.vercel.app/api?username=SouzaJ10&show_icons=true&theme=tokyonight&include_all_commits=true"
         alt="GitHub Stats"
       />
     </td>
     <td>
       <img
         height="200"
-        src="https://souza-j10-github-stats.vercel.app/api/top-langs/?username=SouzaJ10&layout=compact&theme=tokyonight"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=SouzaJ10&layout=compact&theme=tokyonight"
         alt="Top Languages"
       />
     </td>
@@ -109,11 +109,12 @@
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph-henna-mu.vercel.app/graph?username=SouzaJ10&bg_color=0d1117&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SouzaJ10&bg_color=0d1117&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&hide_border=true"
     alt="GitHub Activity Graph"
     width="100%"
   />
 </p>
+
 
 ---
 
